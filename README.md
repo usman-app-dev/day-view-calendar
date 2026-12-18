@@ -2,8 +2,6 @@
 
 A single-day calendar view built with Angular 22. It takes a list of events and lays them out on a 9am–6pm grid so that overlapping events never cover each other and each event uses as much horizontal space as it can.
 
-## How it works
-
 Events are plain objects whose times are in **minutes since 9am**:
 
 ```js
